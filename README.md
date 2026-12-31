@@ -10,7 +10,7 @@ and the sliders its pompoms.
 
 ![The player, the equalizer and the playlist with the skin Llamelody](llamelody/screenshot.png)
 
-Download [`llamelody.wsz`](https://github.com/power-llama/skins/raw/main/llamelody/llamelody.wsz), and open it with
+Download [`llamelody.wsz`](https://github.com/power-llama/skins/raw/refs/heads/main/llamelody/llamelody.wsz), and open it with
 Power Llama.
 
 ## Llamelody 98
@@ -20,7 +20,7 @@ bright green.
 
 ![The player, the equalizer and the playlist with the skin Llamelody 98](llamelody-98/screenshot.png)
 
-Download [`llamelody-98.wsz`](https://github.com/power-llama/skins/raw/main/llamelody-98/llamelody-98.wsz), and
+Download [`llamelody-98.wsz`](https://github.com/power-llama/skins/raw/refs/heads/main/llamelody-98/llamelody-98.wsz), and
 open it with Power Llama.
 
 ## Files
