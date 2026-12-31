@@ -13,13 +13,25 @@ and the sliders its pompoms.
 Download [`llamelody.wsz`](https://github.com/power-llama/skins/raw/main/llamelody/llamelody.wsz), and open it with
 Power Llama.
 
+## Llamelody 98
+
+The same llama as skins were in the nineties: her picture behind everything, few colors, chrome, and a display in
+bright green.
+
+![The player, the equalizer and the playlist with the skin Llamelody 98](llamelody-98/screenshot.png)
+
+Download [`llamelody-98.wsz`](https://github.com/power-llama/skins/raw/main/llamelody-98/llamelody-98.wsz), and
+open it with Power Llama.
+
 ## Files
 
-Each skin has a folder, with its `.wsz` file and what it is made from. The skin Llamelody is drawn by a program
-that needs nothing but Python. After a change, write the `.wsz` file again:
+Each skin has a folder, with its `.wsz` file and what it is made from. They are drawn by
+programs in Python; that of Llamelody 98 takes its shapes from the first one, and needs
+[Pillow](https://python-pillow.org) to read the picture. After a change, write the `.wsz` files again:
 
 ```bash
 python3 llamelody/build.py
+python3 llamelody-98/build.py
 ```
 
 ## Rules
