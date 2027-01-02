@@ -1,0 +1,21 @@
+name = "Light"
+author = "Power Llama"
+
+[colors]
+background = "#f1eff6"
+accent = "#5a4a94"
+surface = "#ffffff"
+raised = "#ffffff"
+field = "#f1eff6"
+line = "#dcd7e6"
+rail = "#d5cfe2"
+text = "#221e2e"
+soft = "#625b76"
+chosen = "#e6e1f1"
+on_chosen = "#221e2e"
+on_accent = "#ffffff"
+handle = "#3d3654"
+button = "#3d3654"
+
+[main_button]
+background = "button"
