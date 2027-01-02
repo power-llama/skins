@@ -1,0 +1,58 @@
+name = "Llamelody"
+author = "Power Llama"
+
+[colors]
+background = "#7d0b22"
+accent = "#f0a13a"
+surface = "#222137"
+raised = "#96122d"
+field = "#34325a"
+line = "#b5485c"
+rail = "#560618"
+text = "#fdf0da"
+soft = "#f3cdb2"
+chosen = "#0b6481"
+on_chosen = "#ffffff"
+on_accent = "#3a0410"
+handle = "#fbe0ca"
+# Those of the poncho.
+shade = "#3d0311"
+blue = "#38b3c8"
+wool = "#fbe0ca"
+rose = "#f0616f"
+gold = "#ffd08a"
+
+[scroll_bar]
+handle = "blue"
+hovered = "wool"
+
+[button]
+on = "gold"
+hovered = { background = "background", color = "text" }
+
+[main_button]
+background = { image = "clasp.png" }
+
+[position]
+place = "edge"
+size = 30
+before = { image = "band.png", tile = true }
+after = { image = "band.png", tile = true, shade = "#3d0311bd" }
+rounding = 0
+handle = { background = { image = "pompon.png" }, size = 32 }
+
+[volume]
+before = "blue"
+
+[equalizer]
+before = "blue"
+
+[spectrum]
+bars = ["blue", "accent", "wool", "rose"]
+
+[bottom]
+background = { image = "fringe.png", tile = true }
+height = 11
+
+[small.position]
+size = 26

@@ -1,7 +1,7 @@
 # Skins of Power Llama
 
 Official skins of [Power Llama](https://github.com/power-llama/power-llama), an audio player that loads classic
-Winamp skins. This project is not affiliated with Winamp.
+Winamp skins, and themes of its modern view. This project is not affiliated with Winamp.
 
 ## Llamelody
 
@@ -23,6 +23,27 @@ bright green.
 Download [`llamelody-98.wsz`](https://github.com/power-llama/skins/raw/refs/heads/main/llamelody-98/llamelody-98.wsz), and
 open it with Power Llama.
 
+## Themes of the modern view
+
+`.poncho` files, for Power Llama 1.0 or later. [How themes are written](https://github.com/power-llama/power-llama/blob/develop/docs/themes.md)
+explains how to make one.
+
+### Llamelody
+
+Her poncho again: its band is the slide of the position, its clasp the main button, and its fringe the edge of the window.
+
+![The large and the small players with the theme Llamelody](modern/llamelody/screenshot.png)
+
+Download [`llamelody.poncho`](https://github.com/power-llama/skins/raw/refs/heads/main/modern/llamelody/llamelody.poncho), and open it with Power Llama.
+
+### Light
+
+For those who prefer dark texts on a light background.
+
+![The large and the small players with the theme Light](modern/light/screenshot.png)
+
+Download [`light.poncho`](https://github.com/power-llama/skins/raw/refs/heads/main/modern/light/light.poncho), and open it with Power Llama.
+
 ## Files
 
 Each skin has a folder, with its `.wsz` file and what it is made from. They are drawn by
@@ -32,11 +53,14 @@ programs in Python; that of Llamelody 98 takes its shapes from the first one, an
 ```bash
 python3 llamelody/build.py
 python3 llamelody-98/build.py
+python3 modern/build.py
 ```
+
+The last one packs the themes of the modern view, whose folders have a `theme.toml` and its pictures.
 
 ## Rules
 
-Only original works: never the skin of someone else, nor a part of one, without the agreement of its author.
+Only original works: never the skin or the theme of someone else, nor a part of one, without the agreement of its author.
 
 ## License
 
